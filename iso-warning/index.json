@@ -3,6 +3,17 @@
   "dossier": "iso-warning",
   "versions": [
     {
+      "version": "26.12.87.4",
+      "firmware": {
+        "fichier": "iso-warning-26.12.87.4.bin",
+        "taille": 841744,
+        "sha": "c62e7dd186401004c7596847a85f68db62addec4"
+      },
+      "notes": {
+        "fr": "iso-warning-26.12.87.4.md"
+      }
+    },
+    {
       "version": "26.12.87.3",
       "firmware": {
         "fichier": "iso-warning-26.12.87.3.bin",
