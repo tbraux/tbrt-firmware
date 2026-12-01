@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "dossier": "iso-warning",
+  "versions": [
+    {
+      "version": "26.12.87.0",
+      "firmware": {
+        "fichier": "iso-warning-26.12.87.0.bin",
+        "taille": 841424,
+        "sha": "9aa39c1bd8df0c7c48c6a396a1a7b64005ab0823"
+      },
+      "notes": {
+        "fr": "iso-warning-26.12.87.0.md"
+      }
+    }
+  ]
+}

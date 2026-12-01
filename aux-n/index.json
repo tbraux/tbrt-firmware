@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "dossier": "aux-n",
+  "versions": [
+    {
+      "version": "26.11.68.6",
+      "firmware": {
+        "fichier": "aux-n-26.11.68.6.hex",
+        "taille": 492604,
+        "sha": "b1e2fe3070973499b9d0bb1bafabea8108499c4a"
+      },
+      "notes": {
+        "fr": "aux-n-26.11.68.6.md"
+      }
+    }
+  ]
+}

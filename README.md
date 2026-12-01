@@ -30,6 +30,17 @@ Retirer une version : supprimer son firmware, **mais garder ses notes**. La
 précédente redevient la plus haute — mais un boîtier qui a déjà la version
 retirée la garde (la page ne propose jamais de redescendre).
 
+## L'index de chaque dossier
+
+Chaque dossier de produit porte un `index.json`, **régénéré
+automatiquement** à chaque dépôt (Action « Index des firmwares »,
+`.github/scripts/indexer.py`) : ne jamais le modifier à la main. Il liste
+les versions, de la plus haute à la plus basse, avec pour chacune son
+firmware (nom, taille, empreinte git, ou `null` s'il a été retiré) et ses
+notes par langue. Les pages lisent cet index comme un simple fichier ; la
+liste du dossier par l'API de GitHub, limitée à 60 consultations par heure
+et par adresse IP, ne sert plus qu'en secours.
+
 ## Pourquoi un dépôt public, à part
 
 Les sources sont dans le dépôt privé `tbrt`. Une page web ne peut lire
